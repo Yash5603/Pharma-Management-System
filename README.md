@@ -1,5 +1,8 @@
 # 💊 Pharma Management System
 
+<img width="1900" height="865" alt="Pharma-Screenshot1" src="https://github.com/user-attachments/assets/5fb85210-6c50-4ac3-bf88-2d2bd4f93edc" />
+
+
 ## 📌 Features
 
 ### 👨‍💼 Admin Module
